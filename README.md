@@ -32,38 +32,6 @@ As seguintes tecnologias são utilizadas no desenvolvimento:
 - **Node.js:** execução do ambiente backend.
 - **MySQL:** armazenamento e gerenciamento dos dados.
 
-## 📂 Estrutura do projeto
-
-O projeto está organizado em arquivos e pastas separados, visando facilitar a manutenção e o desenvolvimento das funcionalidades.
-
-A estrutura completa pode ser consultada diretamente neste repositório.
-
-## ⚙️ Como executar o projeto
-
-1. Clone este repositório:
-
-   ```bash
-   git clone URL_DO_REPOSITORIO
-   ```
-
-2. Entre na pasta do projeto:
-
-   ```bash
-   cd ReUse
-   ```
-
-3. Instale as dependências do backend:
-
-   ```bash
-   npm install
-   ```
-
-4. Configure a conexão com o banco de dados MySQL, utilizando as credenciais locais.
-
-5. Execute o backend conforme o comando configurado no arquivo `package.json`.
-
-6. Abra o projeto no navegador ou utilize o ambiente de desenvolvimento configurado.
-
 ## 🌱 Impacto social
 
 O ReUse busca contribuir para:
