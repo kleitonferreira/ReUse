@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ReUse</title>
+</head>
+<body>
+
+    <header>
+
+        <nav>
+
+            <section class="AreaNav">
+                <a href="home.html " ><img src="imagens/Logo ReUse.png" alt="logo ReUse" width="150px" height="100px"></a>
+                <a href="home.html" >Home</a>
+                <a href="cadastro.html">Cadastro</a>
+                <a href="consulta.html" class="active">Consulta</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="perfil.html">Perfil</a>
+            </section>
+            <section class="AreaLogin">
+
+            <div class="botoes">
+        
+                <a href="login.html" class="btn btn-outline">Entrar</a>
+                <a href="registrar.html" class="btn btn-primary">Cadastrar</a>
+
+            </div>
+            
+            </section>
+            
+
+        </nav>
+
+
+    </header>
+
+    <main>
+
+        <section class="TelaConsulta">
+
+            <div class="titulo-consulta">
+                <h1>Encontre o que procura</h1>
+                <p>Explore os itens disponíveis na comunidade ReUse.</p>
+            </div>
+
+            <!-- Pesquisa e filtros -->
+            <div class="filtros-consulta">
+
+                <input
+                    type="search"
+                    id="pesquisa"
+                    placeholder="Pesquisar produto..."
+                >
+
+                <select id="filtroTipo">
+                    <option value="">Todos os anúncios</option>
+                    <option value="DOACAO">Doações</option>
+                    <option value="NECESSIDADE">Necessidades</option>
+                </select>
+
+                <select id="filtroCategoria">
+                    <option value="">Todas as categorias</option>
+                    <option value="Moveis">Móveis</option>
+                    <option value="Eletronicos">Eletrônicos</option>
+                    <option value="Roupas">Roupas</option>
+                    <option value="Livros">Livros</option>
+                    <option value="Brinquedos">Brinquedos</option>
+                    <option value="Outros">Outros</option>
+                </select>
+
+            </div>
+
+            
+            <div id="listaAnuncios" class="lista-anuncios">
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <script src="js/consulta.js"></script>
+
+    <footer>
+
+        <p class="conteudoFooter1">ReUse — Doar é Transformar</p>
+        <p class="conteudoFooter2">Projeto acadêmico • © 2026 ReUse </p>
+
+    </footer>
+    
+    <script src="js/nav.js"></script>
+</body>
+</html>

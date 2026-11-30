@@ -1,0 +1,718 @@
+*{
+
+margin: 0px;
+
+}
+
+:root{
+
+
+    --verde-pastel: #E4F4E5;
+    --verde-principal: #309E45;
+    --branco: #FFFFFF;
+    --cinza-escuro: #333333;
+    --verde-suave: #C5E8CB;
+    --verde-escuro: #1D6630;
+    --cinza: #68736b;
+    --fundo: #f7faf7;
+    --borda: #e2ebe3;
+    --sombra: 0 12px 35px rgba(25, 75, 36, .09);
+
+
+}
+
+.container-autenticacao {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 30px;
+    
+}
+
+
+.formulario {
+
+    width: 100%;
+    max-width: 450px;
+    padding: 75px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+
+.formulario h1 {
+
+    text-align: center;
+    font-size: 32px;
+    letter-spacing: -1px;
+
+}
+
+
+.formulario input {
+
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+}
+
+
+.formulario button {
+
+    width: 100%;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+
+.formulario p {
+
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    
+
+}
+
+.formulario a{
+
+    text-decoration: none;
+    color: var(--cinza-escuro);
+
+}
+
+.formulario a:hover{
+
+    color: var(--verde-escuro);
+
+}
+
+.TelaRegistro {
+
+    width: 100%;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 55px;
+    color: var(--cinza-escuro);
+    background-color: var(--branco) !important;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+
+}
+
+
+.titulo-formulario {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+#formAnuncio {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.campo-formulario input,
+.campo-formulario select,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.campo-formulario input,
+.campo-formulario select,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+
+.campo-formulario textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+
+#formAnuncio button {
+    padding: 14px;
+    cursor: pointer;
+}
+
+
+#previewImagem img {
+    max-width: 250px;
+    max-height: 200px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.TelaConsulta {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+
+.titulo-consulta {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.titulo-consulta h1 {
+    font-size: 40px;
+    letter-spacing: -1px;
+    color: var(--cinza-escuro);
+}
+
+
+.filtros-consulta {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.filtros-consulta input,
+.filtros-consulta select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.filtros-consulta input {
+    flex: 2;
+    min-width: 0;
+}
+
+.filtros-consulta select {
+    flex: 1;
+    min-width: 0;
+}
+
+
+.lista-anuncios {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+.card-anuncio {
+    background-color: var(--branco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+    transition: transform 0.3s;
+}
+
+.card-anuncio:hover {
+    transform: translateY(-5px);
+}
+
+
+.imagem-anuncio {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.sem-imagem {
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--verde-pastel);
+    font-size: 45px;
+}
+
+
+.conteudo-card {
+    padding: 18px;
+}
+
+.conteudo-card h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+    color: var(--cinza-escuro);
+}
+
+.conteudo-card p {
+    margin-bottom: 12px;
+    color: #666;
+}
+
+
+.tipo-anuncio {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    background-color: var(--verde-pastel);
+    color: var(--verde-escuro);
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+
+.btn-card {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 8px;
+    background-color: var(--verde-principal);
+    color: white;
+    text-decoration: none;
+}
+
+.sobre-banner {
+    background-color: var(--verde-pastel);
+    padding: 65px 30px;
+    text-align: center;
+}
+
+.sobre-banner h1 {
+    font-size: 48px;
+    letter-spacing: -1px;
+    color: var(--cinza-escuro);
+}
+
+.sobre-banner p {
+    max-width: 700px;
+    margin: 15px auto 0;
+    line-height: 1.7;
+    color: var(--cinza-escuro);
+}
+
+
+/* Quem somos */
+.sobre-conteudo {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.sobre-texto h2,
+.sobre-proposito h2 {
+    font-size: 30px;
+    color: var(--verde-escuro);
+    margin-bottom: 15px;
+}
+
+.sobre-texto p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: var(--cinza-escuro);
+}
+
+
+/* Propósito */
+.sobre-proposito {
+    background-color: var(--verde-pastel);
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.proposito-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto 0;
+}
+
+.card-proposito {
+    flex: 1;
+    background-color: var(--branco);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card-proposito h3 {
+    color: var(--verde-principal);
+    margin-bottom: 12px;
+}
+
+.card-proposito p {
+    color: var(--cinza-escuro);
+    line-height: 1.6;
+}
+
+
+/* Missão, visão e valores */
+.sobre-identidade {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.sobre-identidade div {
+    flex: 1;
+}
+
+.sobre-identidade h2 {
+    color: var(--verde-escuro);
+    margin-bottom: 12px;
+}
+
+.sobre-identidade p {
+    line-height: 1.7;
+    color: var(--cinza-escuro);
+}
+
+.tela-perfil {
+    width: 100%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+/* CABEÇALHO */
+
+.perfil-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+    background-color: var(--verde-pastel);
+    border-radius: 15px;
+}
+
+.foto-perfil-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.foto-perfil-container img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+}
+
+.botao-foto {
+    color: var(--verde-escuro);
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.dados-principais h1 {
+    color: var(--cinza-escuro);
+    font-size: 30px;
+}
+
+.dados-principais p {
+    margin: 8px 0;
+    color: var(--cinza-escuro);
+}
+
+.status-perfil {
+    color: var(--verde-escuro);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* INFORMAÇÕES PESSOAIS */
+
+.informacoes-perfil,
+.anuncios-perfil {
+    margin-top: 35px;
+    padding: 30px;
+    background-color: var(--branco);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.titulo-secao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.titulo-secao h2,
+.anuncios-perfil h2 {
+    color: var(--verde-escuro);
+}
+
+.campo-perfil {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.campo-perfil label {
+    font-weight: bold;
+    color: var(--cinza-escuro);
+}
+
+.campo-perfil input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.campo-perfil input:disabled {
+    background-color: #f3f3f3;
+    color: #555;
+}
+
+#botaoEditar,
+#botaoSalvar {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--verde-principal);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#botaoSalvar {
+    width: 100%;
+}
+
+#botaoEditar:hover,
+#botaoSalvar:hover {
+    background-color: var(--verde-escuro);
+}
+
+body {
+
+  margin: 0; font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: var(--cinza-escuro); background: var(--fundo); line-height: 1.6;
+
+}
+
+header{
+
+    background-color: var(--branco);
+
+
+}
+
+nav{
+
+    display: flex;
+    gap: 20px;
+
+}
+
+.AreaNav>a{
+
+    width: 100px;
+    padding-left: 30px;
+    text-decoration: none;
+    color: var(--cinza-escuro);
+
+}
+
+nav a.active{
+
+    color: var(--verde-principal);
+
+}
+
+nav a:hover{
+
+    color: var(--verde-principal);
+
+}
+
+
+.AreaLogin{
+
+    
+    justify-content: end;
+    width: 100%;
+
+}
+
+.AreaLogin>a{
+
+    width: 100px;
+    padding-left: 30px;
+
+}
+
+nav>section{
+
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+
+}
+
+.links,
+.botoes,
+.botoes-home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.pagina-cadastro {
+    overflow-y: hidden;
+}
+
+main{
+
+    
+
+
+}
+
+.container1{
+
+   
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    display: flex;
+    padding: 50px;
+    gap: 150px;
+
+}
+
+.conteudo-container1{
+
+    background-color: var(--verde-suave);
+    padding: 50px;
+    border-radius: 40px;
+
+    
+
+}
+
+.conteudo-container1>h1{
+
+   font-size: 5rem;
+   letter-spacing: -5px;
+   padding: 40px;
+   
+   
+
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+.btn-primary {
+    background-color: #309E45;
+    color: white;
+    border: 2px solid #309E45;
+}
+
+.btn-outline {
+
+    background-color: transparent;
+    color: #309E45;
+    border: 2px solid #309E45;
+}
+
+
+.btn-primary:hover {
+
+    background-color: #1D6630;
+    border-color: #1D6630;
+
+}
+
+.btn-outline:hover {
+
+    background-color: #E4F4E5;
+
+}
+
+.TelaRegistro{
+
+    
+    background-color: var(--verde-escuro);
+    width: 100%;
+    max-width: 1000px;
+    min-height: 700px;
+
+}
+
+footer{
+
+    background-color: var(--verde-escuro);
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+
+.conteudoFooter1{
+
+    align-items: left;
+    justify-content: left;
+    width: 100%;
+    padding: 20px;
+    color: var(--branco);
+
+}
+
+.conteudoFooter2{
+
+    align-items: right;
+    justify-content: right;
+    padding: 20px;
+    color: var(--branco);
+
+}
+
+

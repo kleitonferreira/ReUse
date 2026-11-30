@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ReUse</title>
+</head>
+<body>
+
+    <header>
+
+        <nav>
+
+            <section class="AreaNav">
+                <a href="home.html " ><img src="imagens/Logo ReUse.png" alt="logo ReUse" width="150px" height="100px"></a>
+                <a href="home.html" >Home</a>
+                <a href="cadastro.html" class="active">Cadastro</a>
+                <a href="consulta.html">Consulta</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="perfil.html">Perfil</a>
+            </section>
+            <section class="AreaLogin">
+
+            <div class="botoes">
+        
+                <a href="login.html" class="btn btn-outline">Entrar</a>
+                <a href="registrar.html" class="btn btn-primary">Cadastrar</a>
+
+            </div>
+            
+            </section>
+            
+
+        </nav>
+
+
+    </header>
+
+    <main>
+
+        <section class="TelaRegistro">
+
+            <div class="titulo-formulario">
+                <h1>Novo anúncio</h1>
+                <p>Compartilhe algo que pode fazer a diferença!</p>
+            </div>
+
+            <form id="formAnuncio">
+                
+                <div class="campo-formulario">
+                    <label for="titulo">Nome do produto</label>
+
+                    <input
+                        type="text"
+                        id="titulo"
+                        name="titulo"
+                        placeholder="Ex.: Bicicleta infantil"
+                        required
+                    >
+                </div>
+
+                
+                <div class="campo-formulario">
+                    <label for="categoria">Categoria</label>
+
+                    <select id="categoria" name="categoria" required>
+                        <option value="">Selecione uma categoria</option>
+                        <option value="Moveis">Móveis</option>
+                        <option value="Eletronicos">Eletrônicos</option>
+                        <option value="Roupas">Roupas</option>
+                        <option value="Livros">Livros</option>
+                        <option value="Brinquedos">Brinquedos</option>
+                        <option value="Outros">Outros</option>
+                    </select>
+                </div>
+
+                
+                <div class="campo-formulario">
+                    <label for="descricao">Descrição do produto</label>
+
+                    <textarea
+                        id="descricao"
+                        name="descricao"
+                        placeholder="Conte um pouco sobre o produto..."
+                        required
+                    ></textarea>
+                </div>
+
+                
+                <div class="campo-formulario" id="campoConservacao">
+                    <label for="conservacao">Estado de conservação</label>
+
+                    <select id="conservacao" name="conservacao">
+                        <option value="">Selecione</option>
+                        <option value="NOVO">Novo</option>
+                        <option value="SEMINOVO">Seminovo</option>
+                        <option value="USADO">Usado</option>
+                    </select>
+                </div>
+
+                
+                <div class="campo-formulario">
+                    <label for="imagem">Foto do produto</label>
+
+                    <input
+                        type="file"
+                        id="imagem"
+                        name="imagem"
+                        accept="image/png, image/jpeg, image/webp"
+                    >
+
+                    <div id="previewImagem"></div>
+                </div>
+
+                
+                <button type="submit" class="btn btn-primary">
+                    Publicar anúncio
+                </button>
+
+            </form>
+
+        </section>
+
+
+    </main>
+
+    <script src="js/cadastro.js"></script>
+
+    <footer>
+
+        <p class="conteudoFooter1">ReUse — Doar é Transformar</p>
+        <p class="conteudoFooter2">Projeto acadêmico • © 2026 ReUse </p>
+
+    </footer>
+    
+    <script src="js/nav.js"></script>
+</body>
+</html>

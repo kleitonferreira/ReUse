@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ReUse</title>
+</head>
+<body>
+
+    <header>
+
+        <nav>
+
+            <section class="AreaNav">
+                <a href="home.html " ><img src="imagens/Logo ReUse.png" alt="logo ReUse" width="150px" height="100px"></a>
+                <a href="home.html">Home</a>
+                <a href="cadastro.html">Cadastro</a>
+                <a href="consulta.html">Consulta</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="perfil.html" class="active">Perfil</a>
+            </section>
+            <section class="AreaLogin">
+
+            <div class="botoes">
+        
+                <a href="login.html" class="btn btn-outline">Entrar</a>
+                <a href="registrar.html" class="btn btn-primary">Cadastrar</a>
+
+            </div>
+            
+            </section>
+            
+
+        </nav>
+
+
+    </header>
+
+    <main>
+
+       
+        <section class="tela-perfil">
+
+            <!-- Cabeçalho do perfil -->
+            <div class="perfil-cabecalho">
+
+                <div class="foto-perfil-container">
+                    <img
+                        src="img/usuario-padrao.png"
+                        alt=""
+                        id="fotoPerfil"
+                    >
+
+                    <label for="inputFoto" class="botao-foto">
+                        Alterar foto
+                    </label>
+
+                    <input
+                        type="file"
+                        id="inputFoto"
+                        accept="image/png, image/jpeg, image/webp"
+                        hidden
+                    >
+                </div>
+
+                <div class="dados-principais">
+                    <h1 id="nomePerfil">Nome do usuário</h1>
+                    <p id="emailPerfil">email@exemplo.com</p>
+                    
+                </div>
+
+            </div>
+
+            <!-- Informações pessoais -->
+            <div class="informacoes-perfil">
+
+                <div class="titulo-secao">
+                    <h2>Informações pessoais</h2>
+                    <button type="button" id="botaoEditar">
+                        Editar perfil
+                    </button>
+                </div>
+
+                <form id="formPerfil">
+
+                    <div class="campo-perfil">
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" name="nome" disabled>
+                    </div>
+
+                    <div class="campo-perfil">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" disabled>
+                    </div>
+
+                    <div class="campo-perfil">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" disabled>
+                    </div>
+
+                    <div class="campo-perfil">
+                        <label for="cidade">Cidade</label>
+                        <input type="text" id="cidade" name="cidade" disabled>
+                    </div>
+
+                    <button type="submit" id="botaoSalvar" hidden>
+                        Salvar alterações
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- Anúncios do usuário -->
+            <div class="anuncios-perfil">
+
+                <h2>Meus anúncios</h2>
+
+                <div id="listaMeusAnuncios">
+                    <!-- Os anúncios serão inseridos pelo JavaScript -->
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <script src="js/perfil.js"></script>
+
+    <footer>
+
+        <p class="conteudoFooter1">ReUse — Doar é Transformar</p>
+        <p class="conteudoFooter2">Projeto acadêmico • © 2026 ReUse </p>
+
+    </footer>
+    
+    <script src="js/nav.js"></script>
+</body>
+</html>

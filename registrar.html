@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ReUse</title>
+</head>
+<body>
+
+    <header>
+
+        <nav>
+
+            <section class="AreaNav">
+                <a href="home.html " ><img src="imagens/Logo ReUse.png" alt="logo ReUse" width="150px" height="100px"></a>
+                <a href="home.html" class="active">Home</a>
+                <a href="cadastro.html">Cadastro</a>
+                <a href="consulta.html">Consulta</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="perfil.html">Perfil</a>
+            </section>
+            <section class="AreaLogin">
+
+            <div class="botoes">
+        
+                <a href="login.html" class="btn btn-outline">Entrar</a>
+                <a href="registrar.html" class="btn btn-primary">Cadastrar</a>
+
+            </div>
+            
+            </section>
+            
+
+        </nav>
+
+
+    </header>
+
+    <main>
+
+         <section class="container-autenticacao">
+
+            <div class="formulario">
+                <h1>Crie sua conta!</h1>
+                <p>Faça parte da comunidade ReUse.</p>
+
+                <form id="formRegistro">
+
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone">
+
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" required>
+
+                    <label for="confirmarSenha">Confirmar senha</label>
+                    <input type="password" id="confirmarSenha"
+                        name="confirmarSenha" required>
+
+                    <button type="submit" class="btn btn-primary">
+                        Criar minha conta
+                    </button>
+
+                </form>
+
+                <p>Já possui uma conta?
+                    <a href="login.html">Entrar</a>
+                </p>
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <script src="js/registrar.js"></script>
+
+    <footer>
+
+        <p class="conteudoFooter1">ReUse — Doar é Transformar</p>
+        <p class="conteudoFooter2">Projeto acadêmico • © 2026 ReUse </p>
+
+    </footer>
+    
+    <script src="js/nav.js"></script>
+</body>
+</html>
